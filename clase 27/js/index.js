@@ -28,3 +28,23 @@ console.log(`Hola me llamo ${NAME}, y tengo ${age} años.`)
 let edad =23
 console.log(edad)
 
+/* Comparacion */
+
+
+/*
+
+Igual: no son operadores comunes, te van a indicar "true o false", si una comparacion es correcta o no
+
+ej: 5=="5"//true aqui se presenta si el valor string es el mismo valor numerico.
+
+Estrictamente igual: estrictamente igual no lo son porque un corresponde a un valor numerico y otro corresponde a un valor "string" se representa con 3 ===
+
+No igual: Compara si un numero es distinto de otro 5!=
+
+Estrictamente no igual: 5!=="7" true, se compara si el numero es distinto de otro, es true ya que no son el mismo numero, ademas de ser de otro tipo
+
+mayor o igual que: >= compara si un numero es mayor o igual que otro
+
+menor o igual que <= compara si un numero es menor o igual que otro
+
+*/
